@@ -8,274 +8,240 @@
             name="google-site-verification"
             content="oJ-SpYbMI8RzLHk2LJTNpdFJM8ybuCL_nT5pygXFP6Q"
         />
-        <title>Avidha Raha | Home</title>
-        <link rel="stylesheet" href="style.css" />
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+        <title>Avidha Raha</title>
+        <meta
+            name="description"
+            content="Avidha Raha — award-winning multimedia journalist and documentary photographer interested in climate, conservation and culture."
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Lusitana:wght@400;700&family=Mulish:wght@300;400;500;600&family=Mynerve&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="site.css" />
+        <script>document.documentElement.classList.add('js')</script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
     </head>
-    <body>
-        <!-- Header Navigation Area -->
-        <header>
-            <div class="header-container">
-                <a href="index.html" class="logo transition-trigger"
-                    >Avidha Raha</a
-                >
-                <nav class="nav-links">
-                    <a href="index.html" class="transition-trigger active-nav"
-                        >Home</a
-                    >
-                    <a href="photography.html" class="transition-trigger"
-                        >Photography</a
-                    >
-
-                    <a href="reporting.html" class="transition-trigger"
-                        >Reporting</a
-                    >
-                    <a href="research.html" class="transition-trigger"
-                        >Research</a
-                    >
-                    <a href="#about">About Me</a>
-                </nav>
-            </div>
+    <body class="page-home">
+        <header class="site-header" data-theme="light">
+            <a href="index.html" class="logo transition-trigger">Avidha Raha</a>
+            <nav class="nav">
+                <a href="#about">about me</a>
+                <a href="#contact">contact</a>
+                <a href="work.html" class="transition-trigger">work</a>
+            </nav>
         </header>
-        <!-- Top accent line -->
-        <!--<div
-            style="
-                background-color: var(--accent-sage);
-                height: 10px;
-                width: 100%;
-            "
-        ></div>-->
 
-        <section class="hero-carousel">
-            <div
-                class="carousel-slide active"
-                style="
-                    background-image:
-                        linear-gradient(
-                            rgba(249, 246, 240, 0.85),
-                            rgba(249, 246, 240, 0.85)
-                        ),
-                        url(&quot;https://picsum.photos/1920/1080?random=1&quot;);
-                "
-            ></div>
-            <div
-                class="carousel-slide"
-                style="
-                    background-image:
-                        linear-gradient(
-                            rgba(249, 246, 240, 0.85),
-                            rgba(249, 246, 240, 0.85)
-                        ),
-                        url(&quot;https://picsum.photos/1920/1080?random=2&quot;);
-                "
-            ></div>
-
+        <!-- Landing: stays pinned while the page body slides over it -->
+        <section class="hero" aria-label="Introduction">
+            <div class="hero-media">
+                <img
+                    src="images/hero/hero-1.jpg"
+                    alt="A nunnery and monastery spread across a valley in Ladakh"
+                />
+            </div>
             <div class="hero-text">
-                <h1>Hi, I am Avidha.</h1>
-                <p>A photojournalist and a writer</p>
+                <h1 class="hand" data-hero-line>Hi, I&rsquo;m Avidha.</h1>
+                <p data-hero-line>
+                    An award-winning multimedia journalist and documentary
+                    photographer interested in
+                    <mark>climate, conservation and culture.</mark>
+                </p>
             </div>
         </section>
 
-        <main>
-            <div class="section-title-container">
-                <h2>What I do</h2>
-                <a href="photography.html" class="see-more transition-trigger"
-                    >see more</a
-                >
-            </div>
+        <main class="sheet">
+            <p class="kicker" data-fade>Here&rsquo;s what I do.</p>
 
-            <section class="work-row">
-                <div class="row-label">
-                    <h3>
-                        <a href="photography.html" class="transition-trigger"
-                            >Photography</a
-                        >
-                    </h3>
-                </div>
-                <div class="row-gallery">
-                    <a
-                        href="photography.html"
-                        class="project-card transition-trigger"
+            <!-- Photography -->
+            <section class="block" id="photography">
+                <div class="block-head">
+                    <h2 data-fade>Photography</h2>
+                    <a href="work.html#photography" class="see-more transition-trigger" data-fade
+                        >See More <span aria-hidden="true">&rarr;</span></a
                     >
-                        <img
-                            src="https://picsum.photos/600/450?random=11"
-                            alt="Photography Project"
-                            class="image-placeholder"
-                        />
-                        <p>Something about this project</p>
-                    </a>
-                    <a
-                        href="photography.html"
-                        class="project-card transition-trigger"
-                    >
-                        <img
-                            src="https://picsum.photos/600/450?random=12"
-                            alt="Photography Project"
-                            class="image-placeholder"
-                        />
-                        <p>Something about this project</p>
-                    </a>
                 </div>
-            </section>
 
-            <section class="work-row">
-                <div class="row-label">
-                    <h3>
-                        <a href="reporting.html" class="transition-trigger"
-                            >Reporting</a
-                        >
-                    </h3>
-                </div>
-                <div class="row-gallery">
-                    <a
-                        href="reporting.html"
-                        class="project-card transition-trigger"
-                        style="grid-column: span 2"
-                    >
-                        <img
-                            src="https://picsum.photos/1200/514?random=13"
-                            alt="Reporting Project"
-                            class="image-placeholder structural-wide"
-                        />
-                        <p>Something about this project</p>
-                    </a>
-                </div>
-            </section>
-
-            <section class="work-row">
-                <div class="row-label">
-                    <h3>
-                        <a href="reporting.html" class="transition-trigger"
-                            >Reporting</a
-                        >
-                    </h3>
-                </div>
-                <div class="row-gallery">
-                    <a
-                        href="photography.html"
-                        class="project-card transition-trigger"
-                    >
-                        <img
-                            src="https://picsum.photos/600/450?random=11"
-                            alt="Photography Project"
-                            class="image-placeholder"
-                        />
-                        <p>Something about this project</p>
-                    </a>
-                    <a
-                        href="photography.html"
-                        class="project-card transition-trigger"
-                    >
-                        <img
-                            src="https://picsum.photos/600/450?random=12"
-                            alt="Photography Project"
-                            class="image-placeholder"
-                        />
-                        <p>Something about this project</p>
-                    </a>
-                </div>
-            </section>
-
-            <section id="about" class="about-section">
-                <div class="about-text">
-                    <h3>About me</h3>
-                    <br />
-                    <p>Long Bio</p>
-                    <p>Awards</p>
-
-                    <div class="mini-thumb-row">
-                        <img
-                            src="https://picsum.photos/100/100?random=21"
-                            alt="Thumbnail"
-                            class="mini-thumb"
-                        />
-                        <img
-                            src="https://picsum.photos/100/100?random=22"
-                            alt="Thumbnail"
-                            class="mini-thumb"
-                        />
-                        <img
-                            src="https://picsum.photos/100/100?random=23"
-                            alt="Thumbnail"
-                            class="mini-thumb"
-                        />
+                <div class="carousel" aria-roledescription="carousel">
+                    <div class="carousel-track">
+                        <figure class="slide">
+                            <img src="images/photography/photo-03.jpg" alt="Lobsang and Sonam, the oldest nuns, in the sun" loading="lazy" />
+                            <figcaption>Lobsang and Sonam, the oldest nuns of the nunnery</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <img src="images/photography/photo-02.jpg" alt="Nuns carry harvested grass along a mountain trail" loading="lazy" />
+                            <figcaption>Sync in the fields &mdash; nuns carry the harvest home</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <img src="images/photography/photo-06.jpg" alt="Young nuns head out after school" loading="lazy" />
+                            <figcaption>After school enthusiasm</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <img src="images/photography/photo-04.jpg" alt="A nun walks to a prayer chanting session" loading="lazy" />
+                            <figcaption>Dolma on her way to a prayer chanting session</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <img src="images/photography/photo-37.jpg" alt="A fisherman casts his net at dawn" loading="lazy" />
+                            <figcaption>A fisherman casts his net at first light</figcaption>
+                        </figure>
                     </div>
                 </div>
+            </section>
 
-                <div class="about-gallery">
-                    <img
-                        src="https://picsum.photos/500/500?random=14"
-                        alt="About Image 1"
-                        class="about-sub-img"
-                    />
-                    <img
-                        src="https://picsum.photos/500/500?random=15"
-                        alt="About Image 2"
-                        class="about-sub-img"
-                    />
-                    <img
-                        src="https://picsum.photos/500/500?random=16"
-                        alt="About Image 3"
-                        class="about-sub-img"
-                    />
-                    <img
-                        src="https://picsum.photos/500/500?random=17"
-                        alt="About Image 4"
-                        class="about-sub-img"
-                    />
+            <!-- Reporting -->
+            <section class="block block-split" id="reporting">
+                <div class="split-side">
+                    <h2 data-fade>Reporting</h2>
+                    <a href="work.html#reporting" class="see-more transition-trigger" data-fade
+                        >See More <span aria-hidden="true">&rarr;</span></a
+                    >
+                </div>
+                <div class="story-tiles">
+                    <a class="tile" href="https://ruralindiaonline.org/article/in-matho-bringing-thangkas-back-to-life" target="_blank" rel="noopener">
+                        <img src="images/photography/photo-01.jpg" alt="" loading="lazy" />
+                        <span class="tile-info">
+                            <span class="outlet">People&rsquo;s Archive of Rural India</span>
+                            <span class="title">In Matho: bringing Thangkas back to life</span>
+                        </span>
+                    </a>
+                    <a class="tile" href="https://thelalocal.org/neighborhoods/pico-union/first-indonesian-mosque-pico-union-generations-third-space-september-2026/" target="_blank" rel="noopener">
+                        <img src="images/reporting/02.jpg" alt="" loading="lazy" />
+                        <span class="tile-info">
+                            <span class="outlet">The LA Local</span>
+                            <span class="title">How LA&rsquo;s Indonesian Muslims found a spiritual home in Pico Union</span>
+                        </span>
+                    </a>
+                    <a class="tile" href="https://dialogue.earth/en/climate/ladakhs-apricot-lifeline-challenged-by-a-changing-climate/" target="_blank" rel="noopener">
+                        <img src="images/photography/photo-13.jpg" alt="" loading="lazy" />
+                        <span class="tile-info">
+                            <span class="outlet">Dialogue Earth</span>
+                            <span class="title">Ladakh&rsquo;s apricot lifeline challenged by a changing climate</span>
+                        </span>
+                    </a>
+                    <a class="tile" href="https://www.travelandleisureasia.com/in/destinations/photographs-of-tso-moriri-ladakh/" target="_blank" rel="noopener">
+                        <img src="images/reporting/15.jpg" alt="" loading="lazy" />
+                        <span class="tile-info">
+                            <span class="outlet">Travel + Leisure</span>
+                            <span class="title">Through The Lens: Traversing the high-altitude wonders of Ladakh in pictures</span>
+                        </span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Research -->
+            <section class="block" id="research">
+                <div class="block-head">
+                    <h2 data-fade>Research</h2>
+                </div>
+                <ol class="research-list">
+                    <li>
+                        <a class="research-row" href="https://annenberg.usc.edu/research/center-climate-journalism-and-communication" target="_blank" rel="noopener">
+                            <span class="r-role">Research Assistant<span class="r-year">2026</span></span>
+                            <span class="r-org">USC Center for Climate Journalism and Communications</span>
+                            <span class="r-desc">Researched global climate trends, wrote blogs, handled social media channels, distilled complex content into briefings and managed documentation.</span>
+                            <span class="arrow-circle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="research-row" href="https://learcenter.org" target="_blank" rel="noopener">
+                            <span class="r-role">Research Assistant<span class="r-year">2025&ndash;26</span></span>
+                            <span class="r-org">USC Norman Lear Center</span>
+                            <span class="r-desc">Coded films and analysed global scripted entertainment content.</span>
+                            <span class="arrow-circle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="research-row" href="https://www.anirudhkanisetti.com" target="_blank" rel="noopener">
+                            <span class="r-role">Researcher<span class="r-year">2022&ndash;23</span></span>
+                            <span class="r-org">For writer and historian Anirudh Kanisetti and Ashwitha Jayakumar</span>
+                            <span class="r-desc">Researched material objects in the historical context of the Indian independence movement.</span>
+                            <span class="arrow-circle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="research-row" href="https://1947partitionarchive.org" target="_blank" rel="noopener">
+                            <span class="r-role">Citizen Historian<span class="r-year">2020</span></span>
+                            <span class="r-org">The 1947 Partition Archive</span>
+                            <span class="r-desc">Interviewed and documented oral histories of 1947 Partition survivors, archived at the Stanford University Libraries.</span>
+                            <span class="arrow-circle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span>
+                        </a>
+                    </li>
+                </ol>
+            </section>
+
+            <!-- About -->
+            <section class="block about" id="about">
+                <h2 data-fade>About me</h2>
+                <div class="about-grid">
+                    <div class="about-copy">
+                        <p class="about-lede" data-fade>
+                            I&rsquo;m an award-winning multimedia journalist
+                            and documentary photographer interested in climate,
+                            conservation and culture.
+                        </p>
+                        <p class="small-label">Work seen in</p>
+                        <ul class="logo-wall logo-wall--featured" aria-label="Publications">
+                            <li><a href="https://www.natgeotraveller.in/" target="_blank" rel="noopener" title="National Geographic Traveller India"><img style="--s:1.01" src="images/logos/nat-geo-traveller.png" alt="National Geographic Traveller India" loading="lazy" /></a></li>
+                            <li><a href="https://www.travelandleisureasia.com/in/" target="_blank" rel="noopener" title="Travel + Leisure India & South Asia"><img style="--s:1.00" src="images/logos/travel-leisure-india.png" alt="Travel + Leisure India & South Asia" loading="lazy" /></a></li>
+                            <li><a href="https://www.sonybbcearth.com/" target="_blank" rel="noopener" title="Sony BBC Earth"><img style="--s:1.32" src="images/logos/bbc-earth.svg" alt="Sony BBC Earth" loading="lazy" /></a></li>
+                            <li><a href="https://www.fujifilm.com/in/en" target="_blank" rel="noopener" title="Fujifilm"><img style="--s:1.00" src="images/logos/fujifilm.svg" alt="Fujifilm" loading="lazy" /></a></li>
+                            <li><a href="https://thewire.in/" target="_blank" rel="noopener" title="The Wire"><img style="--s:1.14" src="images/logos/the-wire.svg" alt="The Wire" loading="lazy" /></a></li>
+                            <li><a href="https://www.telegraphindia.com/" target="_blank" rel="noopener" title="The Telegraph India"><img style="--s:0.96" src="images/logos/the-telegraph-india.svg" alt="The Telegraph India" loading="lazy" /></a></li>
+                            <li><a href="https://timesofindia.indiatimes.com/" target="_blank" rel="noopener" title="The Times of India"><img style="--s:0.55" src="images/logos/times-of-india.svg" alt="The Times of India" loading="lazy" /></a></li>
+                            <li><a href="https://scroll.in/" target="_blank" rel="noopener" title="Scroll.in"><img style="--s:0.96" src="images/logos/scroll.svg" alt="Scroll.in" loading="lazy" /></a></li>
+                        </ul>
+                    </div>
+                    <figure class="about-photo">
+                        <img src="images/photography/photo-05.jpg" alt="Two women in traditional dress in the Himalayas" loading="lazy" />
+                    </figure>
+                </div>
+                <div class="press">
+                    <p class="small-label">Also seen in</p>
+                    <ul class="logo-wall" aria-label="More publications">
+                            <li><a href="https://ruralindiaonline.org/" target="_blank" rel="noopener" title="People's Archive of Rural India"><img style="--s:1.18" src="images/logos/pari.png" alt="People's Archive of Rural India" loading="lazy" /></a></li>
+                            <li><a href="https://himalayangeographic.com/" target="_blank" rel="noopener" title="Himalayan Geographic"><img style="--s:1.20" src="images/logos/himalayan-geographic.png" alt="Himalayan Geographic" loading="lazy" /></a></li>
+                            <li><a href="https://www.tripoto.com/" target="_blank" rel="noopener" title="Tripoto"><img style="--s:1.02" src="images/logos/tripoto.svg" alt="Tripoto" loading="lazy" /></a></li>
+                            <li><a href="https://www.uscannenbergmedia.com/" target="_blank" rel="noopener" title="USC Annenberg Media"><img style="--s:0.65" src="images/logos/usc-annenberg-media.png" alt="USC Annenberg Media" loading="lazy" /></a></li>
+                            <li><a href="https://coveringclimatenow.org/" target="_blank" rel="noopener" title="Covering Climate Now"><img style="--s:0.58" src="images/logos/covering-climate-now.svg" alt="Covering Climate Now" loading="lazy" /></a></li>
+                            <li><a href="https://dialogue.earth/" target="_blank" rel="noopener" title="Dialogue Earth"><img style="--s:1.31" src="images/logos/dialogue-earth.png" alt="Dialogue Earth" loading="lazy" /></a></li>
+                            <li><a href="https://www.eco-business.com/" target="_blank" rel="noopener" title="Eco-Business"><img style="--s:0.94" src="images/logos/eco-business.svg" alt="Eco-Business" loading="lazy" /></a></li>
+                            <li><a href="https://thelalocal.org/" target="_blank" rel="noopener" title="The LA Local"><img style="--s:0.82" src="images/logos/the-la-local.svg" alt="The LA Local" loading="lazy" /></a></li>
+                            <li><a href="https://laist.com/" target="_blank" rel="noopener" title="LAist"><img style="--s:1.21" src="images/logos/laist.svg" alt="LAist" loading="lazy" /></a></li>
+                            <li><a href="https://lamaterial.com/" target="_blank" rel="noopener" title="L.A. Material"><img style="--s:0.84" src="images/logos/la-material.png" alt="L.A. Material" loading="lazy" /></a></li>
+                            <li><a href="https://asamnews.com/" target="_blank" rel="noopener" title="AsAm News"><img style="--s:1.03" src="images/logos/asam-news.png" alt="AsAm News" loading="lazy" /></a></li>
+                            <li><span class="logo-text">Heritage Himalaya</span></li>
+                    </ul>
                 </div>
             </section>
         </main>
 
-        <footer>
-            <div class="footer-content">
-                <div class="footer-links">
-                    <a href="index.html" class="transition-trigger">Home</a>
-                    <a href="photography.html" class="transition-trigger"
-                        >My Projects</a
-                    >
-                    <a href="#about">About Me</a>
-                    <br /><br />
-                    <p>avidha c.2026</p>
-                </div>
-                <div class="footer-right">
-                    <div class="social-dots">
-                        <img
-                            src="https://picsum.photos/70/70?random=31"
-                            alt="Social Media Link"
-                            class="dot"
-                        />
-                        <img
-                            src="https://picsum.photos/70/70?random=32"
-                            alt="Social Media Link"
-                            class="dot"
-                        />
-                        <img
-                            src="https://picsum.photos/70/70?random=33"
-                            alt="Social Media Link"
-                            class="dot"
-                        />
-                        <img
-                            src="https://picsum.photos/70/70?random=34"
-                            alt="Social Media Link"
-                            class="dot"
-                        />
-                        <img
-                            src="https://picsum.photos/70/70?random=35"
-                            alt="Social Media Link"
-                            class="dot"
-                        />
-                        <img
-                            src="https://picsum.photos/70/70?random=36"
-                            alt="Social Media Link"
-                            class="dot"
-                        />
-                    </div>
-                    <p>avidha@gmail.com</p>
-                </div>
-            </div>
-        </footer>
+        <section class="contact" id="contact">
+            <img class="contact-bg" src="images/photography/photo-02.jpg" alt="" loading="lazy" />
+            <a class="contact-link" href="mailto:avidharaha@gmail.com">
+                <span class="contact-text">To collaborate, write me an email<br />at <u>avidharaha@gmail.com</u></span>
+                <span class="arrow-circle arrow-circle--lg" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span>
+            </a>
+            <footer class="site-footer">
+                <p>&copy; 2026&ndash;2027 Avidha Raha</p>
+                <ul class="socials">
+                    <li><a href="#" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a></li>
+                    <li><a href="#" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></li>
+                    <li><a href="mailto:avidharaha@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg></a></li>
+                </ul>
+            </footer>
+        </section>
+        <div class="lightbox" aria-hidden="true" role="dialog" aria-label="Photo viewer">
+            <button class="lb-btn lb-close" aria-label="Close">&times;</button>
+            <button class="lb-btn lb-prev" aria-label="Previous photo">&larr;</button>
+            <figure>
+                <img class="lb-img" src="" alt="" />
+                <figcaption class="lb-cap"></figcaption>
+            </figure>
+            <button class="lb-btn lb-next" aria-label="Next photo">&rarr;</button>
+        </div>
 
-        <script src="script.js"></script>
+        <script src="site.js"></script>
     </body>
 </html>

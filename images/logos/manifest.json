@@ -1,0 +1,21 @@
+[
+  {"name": "National Geographic Traveller India", "file": "images/logos/nat-geo-traveller.png", "url": "https://www.natgeotraveller.in/"},
+  {"name": "Travel + Leisure India & South Asia", "file": "images/logos/travel-leisure-india.png", "url": "https://www.travelandleisureasia.com/in/"},
+  {"name": "The Wire", "file": "images/logos/the-wire.svg", "url": "https://thewire.in/"},
+  {"name": "The Telegraph India", "file": "images/logos/the-telegraph-india.svg", "url": "https://www.telegraphindia.com/"},
+  {"name": "The Times of India", "file": "images/logos/times-of-india.svg", "url": "https://timesofindia.indiatimes.com/"},
+  {"name": "People's Archive of Rural India", "file": "images/logos/pari.png", "url": "https://ruralindiaonline.org/"},
+  {"name": "Himalayan Geographic", "file": "images/logos/himalayan-geographic.png", "url": "https://himalayangeographic.com/"},
+  {"name": "Tripoto", "file": "images/logos/tripoto.svg", "url": "https://www.tripoto.com/"},
+  {"name": "Sony BBC Earth", "file": "images/logos/bbc-earth.svg", "url": "https://www.sonybbcearth.com/"},
+  {"name": "Fujifilm", "file": "images/logos/fujifilm.svg", "url": "https://www.fujifilm.com/in/en"},
+  {"name": "USC Annenberg Media", "file": "images/logos/usc-annenberg-media.png", "url": "https://www.uscannenbergmedia.com/"},
+  {"name": "Covering Climate Now", "file": "images/logos/covering-climate-now.svg", "url": "https://coveringclimatenow.org/"},
+  {"name": "Dialogue Earth", "file": "images/logos/dialogue-earth.png", "url": "https://dialogue.earth/"},
+  {"name": "Scroll.in", "file": "images/logos/scroll.svg", "url": "https://scroll.in/"},
+  {"name": "Eco-Business", "file": "images/logos/eco-business.svg", "url": "https://www.eco-business.com/"},
+  {"name": "The LA Local", "file": "images/logos/the-la-local.svg", "url": "https://thelalocal.org/"},
+  {"name": "LAist", "file": "images/logos/laist.svg", "url": "https://laist.com/"},
+  {"name": "L.A. Material", "file": "images/logos/la-material.png", "url": "https://lamaterial.com/"},
+  {"name": "AsAm News", "file": "images/logos/asam-news.png", "url": "https://asamnews.com/"}
+]

@@ -2,6 +2,40 @@ document.addEventListener("DOMContentLoaded", () => {
   // 1. Smooth Fade-In on Page Load
   gsap.to("body", { opacity: 1, duration: 0.6, ease: "power2.out" });
 
+  // 1b. Image Reveal: a mask wipes from the top edge down to full height
+  const revealImages = Array.from(document.querySelectorAll("main img")).filter(
+    (img) => !img.closest(".carousel-slide"),
+  );
+  const reduceMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)",
+  ).matches;
+
+  if (revealImages.length > 0 && !reduceMotion) {
+    gsap.set(revealImages, { clipPath: "inset(0% 0% 100% 0%)" });
+
+    // Reveal each image as it enters the viewport (above-the-fold ones reveal on load)
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .map((entry) => entry.target);
+        if (visible.length === 0) return;
+
+        visible.forEach((img) => observer.unobserve(img));
+        gsap.to(visible, {
+          clipPath: "inset(0% 0% 0% 0%)",
+          duration: 1.1,
+          ease: "power3.inOut",
+          stagger: 0.15,
+          delay: 0.2,
+          clearProps: "clipPath",
+        });
+      },
+      { rootMargin: "0px 0px -10% 0px" },
+    );
+    revealImages.forEach((img) => observer.observe(img));
+  }
+
   // 2. Intercept Click Events for Page Fade-Out Transition
   const links = document.querySelectorAll(".transition-trigger");
   links.forEach((link) => {
@@ -110,3 +144,49 @@ filterItems.forEach((filterLi) => {
     applyProjectFilterAnimated(targetedCategory);
   });
 });
+
+// 6. Photography Lightbox
+(() => {
+  const lightbox = document.querySelector(".lightbox");
+  if (!lightbox) return;
+  const items = Array.from(document.querySelectorAll(".gallery-item img"));
+  const big = lightbox.querySelector(".lightbox-img");
+  let index = 0;
+
+  const show = (i) => {
+    index = (i + items.length) % items.length;
+    big.src = items[index].src;
+    big.alt = items[index].alt;
+  };
+  const open = (i) => {
+    show(i);
+    lightbox.classList.add("open");
+    lightbox.setAttribute("aria-hidden", "false");
+  };
+  const close = () => {
+    lightbox.classList.remove("open");
+    lightbox.setAttribute("aria-hidden", "true");
+  };
+
+  items.forEach((img, i) =>
+    img.parentElement.addEventListener("click", () => open(i)),
+  );
+  lightbox.querySelector(".lightbox-close").addEventListener("click", close);
+  lightbox.querySelector(".lightbox-prev").addEventListener("click", (e) => {
+    e.stopPropagation();
+    show(index - 1);
+  });
+  lightbox.querySelector(".lightbox-next").addEventListener("click", (e) => {
+    e.stopPropagation();
+    show(index + 1);
+  });
+  lightbox.addEventListener("click", (e) => {
+    if (e.target === lightbox) close();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (!lightbox.classList.contains("open")) return;
+    if (e.key === "Escape") close();
+    if (e.key === "ArrowLeft") show(index - 1);
+    if (e.key === "ArrowRight") show(index + 1);
+  });
+})();
