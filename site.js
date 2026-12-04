@@ -95,6 +95,34 @@
     if (e.persisted) gsap.set("body", { opacity: 1 });
   });
 
+  /* ------------------------------------------------------------------
+     Research: collapsed list behind a toggle row
+     ------------------------------------------------------------------ */
+  function initResearch() {
+    const btn = $(".research-toggle");
+    const box = $(".research-collapse");
+    if (!btn || !box) return;
+    const set = (open) => {
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      box.classList.toggle("is-open", open);
+    };
+    btn.addEventListener("click", () =>
+      set(btn.getAttribute("aria-expanded") !== "true"),
+    );
+    // page height changed — keep scroll-driven bits in sync
+    box.addEventListener("transitionend", (e) => {
+      if (e.target === box && window.ScrollTrigger) ScrollTrigger.refresh();
+    });
+    // arriving at / jumping to #research opens it
+    const fromHash = () => location.hash === "#research" && set(true);
+    fromHash();
+    window.addEventListener("hashchange", fromHash);
+    $$('a[href$="#research"]').forEach((a) =>
+      a.addEventListener("click", () => set(true)),
+    );
+  }
+  initResearch();
+
   if (reduce) {
     $$(".hero-text mark").forEach((m) => m.classList.add("is-drawn"));
     $$(".work-index a")[0]?.classList.add("is-active");
@@ -286,6 +314,20 @@
       }
     });
 
+    // a slide click (not a drag) goes to the full photography page
+    slides.forEach((slide) => {
+      slide.setAttribute("tabindex", "0");
+      slide.setAttribute("role", "link");
+      slide.setAttribute("aria-label", "See more photography");
+      const open = () => (location.href = "work.html#photography");
+      slide.addEventListener("click", () => {
+        if (!track.dataset.dragged) open();
+      });
+      slide.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") open();
+      });
+    });
+
     if (!reduce) {
       setInterval(() => {
         if (!hovering && inView && !down && !document.hidden && !$(".lightbox.open")) next();
@@ -380,7 +422,7 @@
     const lb = $(".lightbox");
     if (!lb) return;
     // work-page photos, or the home carousel slides
-    const buttons = $$(".photo-open, .carousel .slide");
+    const buttons = $$(".photo-open");
     const big = $(".lb-img", lb);
     const cap = $(".lb-cap", lb);
     let index = 0;
